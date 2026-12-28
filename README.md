@@ -4,7 +4,7 @@ A collection of applied machine learning projects covering supervised learning, 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Language: Python](https://img.shields.io/badge/Language-Python%203.8%2B-blue.svg)](https://www.python.org/)
-[![Status: Active](https://img.shields.io/badge/Status-Active-brightgreen.svg)](#)
+![Status: Active](https://img.shields.io/badge/Status-Active-brightgreen.svg)
 
 ## Overview
 
